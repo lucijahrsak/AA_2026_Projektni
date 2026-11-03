@@ -3,7 +3,7 @@ body {
 
         background-color:#121212;
         font-family:  Helvetica,Arial, sans-serif;
-        
+        color: #b3b3b3;
 
 }
 
@@ -14,6 +14,11 @@ hr.hrAlbum{
    background-color: #1db954;
 }
 
+
+a {                                 /*mice plavo i ljubicasto iz linkova*/
+    text-decoration: none;
+    color: inherit;
+}
 
 h1 {
     
@@ -39,13 +44,17 @@ h4   {
     
 }
 
-.header {
+header {
 
     display: flex; /*ovo omogucuje da je sve lijepo jedno iza drugog*/
+    justify-content: space-between;     /*ovo unutar headera stavi jednu stvar left drugu right*/
+    align-items: center;
     background-color:#212121;
     height: 70px;
-    align-content: center;
     margin: 10px;
+    padding: 10px;
+    padding-right:70px;
+    padding-left: 20px;
 }
 
 
@@ -53,9 +62,52 @@ h4   {
      
     background-color: #212121;
     align-items: center;
-    padding: 20px;
+    
     
 }
+
+.dropDown {
+
+    position: relative;
+}
+
+.dropBtn img {
+
+    width: 40px;
+    height: 40px;
+    
+}
+
+.dropDownContent {
+  display: none;
+  position: absolute;
+  background-color: #212121;
+  border: 4px #1db954 solid;
+  min-width: 100px;
+  padding: 20px;
+  right: 0;     /*aligna content na desnu stranu gumba*/
+ 
+}
+
+.dropBtn{
+    background-color: transparent;  
+    border: none;
+    padding: 0;
+
+}
+
+.dropDown:hover .dropDownContent {      /*nakon howera, droppa se down i promjeni sa none u block*/
+  display: block;
+}
+
+
+
+.dropDownRow {
+    padding: 5px;
+    display: block;
+}
+
+
 
 
 .mainContent {          /*TU BI TREBALO BITI VISE BLOKOVA PO TIPU */
