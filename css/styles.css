@@ -1,3 +1,9 @@
+
+*{
+    
+    margin: 0;  
+}
+
 body {
 
 
@@ -80,24 +86,26 @@ header {
 
 .dropDownContent {
   display: none;
-  position: absolute;
   background-color: #212121;
   border: 4px #1db954 solid;
   min-width: 100px;
   padding: 20px;
-  right: 0;     /*aligna content na desnu stranu gumba*/
+  position: absolute;       /*postavlja mu ishodiste na pocetku od kontenjera koji mu je parent znaci header*/
+  right: 0;                 /*aligna content na desnu stranu browsera, + bude nice ispod gumba*/
+
  
 }
 
 .dropBtn{
     background-color: transparent;  
-    border: none;
+    border: none;   
     padding: 0;
 
 }
 
-.dropDown:hover .dropDownContent {      /*nakon howera, droppa se down i promjeni sa none u block*/
+.dropDown:hover .dropDownContent {      /*nakon howera, pojavi se i promjeni sa none u block*/
   display: block;
+ 
 }
 
 
@@ -112,10 +120,18 @@ header {
 
 .mainContent {          /*TU BI TREBALO BITI VISE BLOKOVA PO TIPU */
 
-    display: inline-flexbox;        /*ovo mora bit inline da album blokovi jedni za drugim budu in the same line*/
+    display:flex;        /*ovo mora bit inline da album blokovi jedni za drugim budu in the same line*/
     background-color: #212121;
     padding: 20px;
     margin: 10px;
+    flex-wrap: wrap;        /*ovo dopusta elemetima da odu u drugi row, specificno treba za title card*/
+}
+
+.titleCard {
+    width: 100%;    /*ovo pomaze da titlecard bude u svojoj liniji*/
+    margin: 5px;
+    margin-top: 10px;
+    margin-bottom: 15px;
 }
 
 .albumBlock {           /*u ovome je slika, izvodac, naziv i godina*/
@@ -124,9 +140,10 @@ display:inline-block;       /*albumi idu jedni za drugim ali ide slika, onda isp
 width: 200px;
 height: 300px;
 padding: 20px;
+transition: all .25s ;
+ text-overflow: ellipsis;
 
-
-
+vertical-align: top;
 }
 
 
@@ -147,23 +164,55 @@ padding: 20px;
 
 .artist {
 
-color: #b3b3b3;
+color: #939191;
+height: 35px;
+width: 200px;
+display: flex;
+align-items: center;
 
+}
+
+.artist h3 {
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .albumName {
 
 color: #b3b3b3;
+height: 30px;
+width: 200px;
+display: flex;
+align-items: center;  
 }
+
+.albumName h3 {
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
 
 .year {
 
-color: #b3b3b3;
+color: #8c8888;
+height: 20px;
+width: 200px;
+display: flex;
+align-items: center; 
+}
+
+.year h4{
+    margin: 0;
 }
 
 
 .albumBlock:hover{
     background-color: #121212;
+    transform: scale(1.05);
 }
 
 
@@ -187,6 +236,7 @@ color: #b3b3b3;
 
 .headline {
     margin-bottom: 20px;
+    width: 100%;
 
 }
 
@@ -211,7 +261,9 @@ color: #b3b3b3;
 .secondRow {
 
     display: flex;
+    
     flex-direction: row;
+    flex-wrap: wrap;
     gap: 40px;
 
 

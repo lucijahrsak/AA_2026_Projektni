@@ -16,7 +16,8 @@
     "Atmospheric",
     "Dystopian"
   ],
-  "producer": "Tyler Joseph"
+  "producer": "Tyler Joseph",
+  "spotify" : "https://open.spotify.com/album/621cXqrTSSJi1WqDMSLmbL"
   
 },
  
@@ -36,7 +37,8 @@
     "Passionate",
     "Anthemic"
   ],
-  "producer":"Tyler Joseph"
+  "producer":"Tyler Joseph",
+  "spotify": "https://open.spotify.com/album/1El3k8dU3sKyoGUeuyrolH"
 },
 
 {
@@ -55,38 +57,676 @@
     "Passionate",
     "Energetic"
   ],
-  "producer":"Tyler Joseph"
+  "producer":"Tyler Joseph",
+  "spotify":"https://open.spotify.com/album/2pvaY5uQvitGuztVNfsRR8"
+},
+
+{
+  "id": 4,
+  "albumName": "Clancy",
+  "artist": "twenty one pilots",
+  "image": "https://coverartarchive.org/release-group/dbecf03e-18ab-4d35-8371-a30c1dc356ba/front",
+  "genres": [
+    "Pop Rap",
+    "Alt-Pop",
+    "Indie Rock"
+  ],
+  "releaseDate": "2024-05-24",
+  "vibes": [
+    "Anxious",
+    "Introspective",
+    "Dystopian"
+  ],
+  "producer":"Tyler Joseph",
+  "spotify": "https://open.spotify.com/album/1KFWgQTw3EMTQebaaepVBI"
+},
+
+{
+  "id": 5,
+  "albumName": "Twenty One Pilots",
+  "artist": "twenty one pilots",
+  "image": "https://coverartarchive.org/release-group/480b2f67-7ad6-4e5e-a308-d243cb61f664/front",
+  "genres": [
+    "Piano Rock",
+    "Indie Pop",
+    "Art Pop"
+  ],
+  "releaseDate": "2009-12-29",
+  "vibes": [
+    "Melancholic",
+    "Introspective",
+    "Cold"
+  ],
+  "producer":"Tyler Joseph",
+  "spotify":"https://open.spotify.com/album/6rgWZP4QFBjEFF0n6JWEOa"
+},
+
+{
+  "id": 6,
+  "albumName": "Blurryface",
+  "artist": "twenty one pilots",
+  "image": "https://coverartarchive.org/release-group/cf556b32-6f0c-4d32-9cbb-cc219a20566f/front",
+  "genres": [
+    "Alt-Pop",
+    "Electropop",
+    "Pop Rap"
+  ],
+  "releaseDate": "2015-05-17",
+  "vibes": [
+    "Nostalgia",
+    "Introspective",
+    "Atmospheric"
+  ],
+  "producer":"Tyler Joseph",
+  "spotify":"https://open.spotify.com/album/3cQO7jp5S9qLBoIVtbkSM1"
+},
+
+
+{
+  "id": 7,
+  "albumName": "Vessel",
+  "artist": "twenty one pilots",
+  "image": "https://coverartarchive.org/release-group/71304780-1d90-4c34-bf5b-84935d8348bc/front",
+  "genres": [
+    "Indie Pop",
+    "Electropop",
+    "Pop Rap"
+  ],
+  "releaseDate": "2013-01-08",
+  "vibes": [
+    "Energetic",
+    "Anxious",
+    "Depressive"
+  ],
+  "producer":"Tyler Joseph",
+  "spotify":"https://open.spotify.com/album/2r2r78NE05YjyHyVbVgqFn"
+},
+
+{
+  "id": 8,
+  "albumName": "Scaled and Icy",
+  "artist": "twenty one pilots",
+  "image": "https://coverartarchive.org/release-group/56a58213-5784-44d3-859c-8ae84e4f47cc/front",
+  "genres": [
+    "Indie Pop",
+    "Pop Rap",
+    "Indietronica"
+  ],
+  "releaseDate": "2021-05-21",
+  "vibes": [
+    "Summer",
+    "Bright",
+    "Uplifting"
+  ],
+  "producer":"Tyler Joseph",
+  "spotify":"https://open.spotify.com/album/0Q5XBpCYFgUWiG9DUWyAmJ"
+},
+
+{
+  "id": 9,
+  "albumName": "Revolver",
+  "artist": "The Beatles",
+  "image": "https://coverartarchive.org/release-group/72d15666-99a7-321e-b1f3-a3f8c09dff9f/front",
+  "genres": [
+    "Pop Rock",
+    "Psychedelic Pop",
+    "Psychedelic Rock"
+  ],
+  "releaseDate": "1966-08-05",
+  "vibes": [
+    "Psycedelic",
+    "Sureal",
+    "Warm"
+  ],
+  "producer":"George Martin",
+  "spotify":"https://open.spotify.com/album/3PRoXYsngSwjEQWR5PsHWR"
+},
+
+{
+  "id": 10,
+  "albumName": "Abbey Road",
+  "artist": "The Beatles",
+  "image": "https://coverartarchive.org/release-group/9162580e-5df4-32de-80cc-f45a8d8a9b1d/front",
+  "genres": [
+    "Pop Rock",
+    "Progressive Pop",
+    "Psychedelic Rock"
+  ],
+  "releaseDate": "1969-09-26",
+  "vibes": [
+    "Summer",
+    "Warm",
+    "Playful"
+  ],
+  "producer":"George Martin",
+  "spotify":"https://open.spotify.com/album/0ETFjACtuP2ADo6LFhL6HN"
+},
+
+{
+  "id": 11,
+  "albumName": "Rubber Soul",
+  "artist": "The Beatles",
+  "image": "https://coverartarchive.org/release-group/dca03435-8adb-30a5-ba82-5a162267ff38/front",
+  "genres": [
+    "Pop Rock",
+    "Progressive Pop",
+    "Folk Rock"
+  ],
+  "releaseDate": "1965-12-03",
+  "vibes": [
+    "Autumn",
+    "Warm",
+    "Psycedelic"
+  ],
+  "producer":"George Martin",
+  "spotify":"https://open.spotify.com/album/50o7kf2wLwVmOTVYJOTplm"
+},
+
+{
+  "id": 12,
+  "albumName": "Sgt. Pepper's Lonely Hearts Club Band",
+  "artist": "The Beatles",
+  "image": "https://coverartarchive.org/release-group/9f7a4c28-8fa2-3113-929c-c47a9f7982c3/front",
+  "genres": [
+    "Pop Rock",
+    "Psychedelic Pop",
+    "Psychedelic Rock"
+  ],
+  "releaseDate": "1967-05-26",
+  "vibes": [
+    "Psycedelic",
+    "Playful",
+    "Sureal"
+  ],
+  "producer":"George Martin",
+  "spotify":"https://open.spotify.com/album/6QaVfG1pHYl1z15ZxkvVDW"
+},
+
+{
+  "id": 13,
+  "albumName": "The Beatles",
+  "artist": "The Beatles",
+  "image": "https://coverartarchive.org/release-group/055be730-dcad-31bf-b550-45ba9c202aa3/front",
+  "genres": [
+    "Rock",
+    "Pop Rock",
+    "Blues Rock"
+  ],
+  "releaseDate": "1968-11-22",
+  "vibes": [
+    "Psycedelic",
+    "Playful",
+    "Sureal"
+  ],
+  "producer":"George Martin",
+  "spotify":"https://open.spotify.com/album/1klALx0u4AavZNEvC4LrTL"
+},
+
+{
+  "id": 14,
+  "albumName": "Highway 61 Revisited",
+  "artist": "Bob Dylan",
+  "image": "https://coverartarchive.org/release-group/fb48b1dc-412f-36aa-8820-1023c08c46c6/front",
+  "genres": [
+    "Folk Rock",
+    "Singer Songwriter",
+    "Blues Rock"
+  ],
+  "releaseDate": "1965-08-30",
+  "vibes": [
+    "Existential",
+    "Sarcastic",
+    "Satirical"
+  ],
+  "producer":"Bob Johnston",
+  "spotify":"https://open.spotify.com/album/6YabPKtZAjxwyWbuO9p4ZD"
+},
+
+
+{
+  "id": 15,
+  "albumName": "Song of Leonard Cohen",
+  "artist": "Leonard Cohen",
+  "image": "https://coverartarchive.org/release-group/34291a49-8df9-304e-bd39-16b11d829d5f/front",
+  "genres": [
+    "Contemporary Folk",
+    "Singer Songwriter",
+    "Chamber Folk"
+  ],
+  "releaseDate": "1967-12-27",
+  "vibes": [
+    "Melancholic",
+    "Introspective",
+    "Bittersweet"
+  ],
+  "producer":"John Simon",
+  "spotify":"https://open.spotify.com/album/2Aiv0ThDpFa7lqHphR6MN5"
+},
+
+
+{
+  "id": 16,
+  "albumName": "Pet Sounds",
+  "artist": "The Beach Boys",
+  "image": "https://coverartarchive.org/release/58e70b2e-d73d-493a-8648-ace64d439a6b/7129307368.jpg",
+  "genres": [
+    "Baroque Pop",
+    "Sunshine Pop",
+    "Psychedelic Pop"
+  ],
+  "releaseDate": "1966-05-16",
+  "vibes": [
+    "Bittersweet",
+    "Lush",
+    "Summer"
+  ],
+  "producer":"Brian Wilson",
+  "spotify":"https://open.spotify.com/album/2CNEkSE8TADXRT2AzcEt1b"
+},
+
+{
+  "id": 17,
+  "albumName": "The Velvet Underground & Nico",
+  "artist": "The Velvet Underground & Nico",
+  "image": "https://coverartarchive.org/release-group/5cbd9d7b-597a-3c5e-bfd1-c2b364215560/front",
+  "genres": [
+    "Art Rock",
+    "Garage Rock",
+    "Proto Punk"
+  ],
+  "releaseDate": "1967-03-12",
+  "vibes": [
+    "Raw",
+    "Nihilistic",
+    "Psycedelic"
+  ],
+  "producer":"Andy Warhole",
+  "spotify":"https://open.spotify.com/album/4xwx0x7k6c5VuThz5qVqmV"
+},
+
+{
+  "id": 18,
+  "albumName": "Five Leaves Left",
+  "artist": "Nick Drake",
+  "image": "https://coverartarchive.org/release-group/b9c4fc17-0dc5-3aa5-b1b9-08e1446e5bea/front",
+  "genres": [
+    "Chamber Folk",
+    "Singer Songwriter",
+    "Contemporary Folk"
+  ],
+  "releaseDate": "1969-06-03",
+  "vibes": [
+    "Autumn",
+    "Lonely",
+    "Melancholic"
+  ],
+  "producer":"Joe Boyd",
+  "spotify":"https://open.spotify.com/album/5zau80zbjOc2uEO5P1olK1"
+},
+{
+  "id": 19,
+  "albumName": "Led Zepellin II",
+  "artist": "Led Zepellin",
+  "image": "https://coverartarchive.org/release-group/33b4653d-006e-3cc1-8afb-386b15a6cd6e/front",
+  "genres": [
+    "Rock",
+    "Hard Rock",
+    "Blues Rock"
+  ],
+  "releaseDate": "1969-10-22",
+  "vibes": [
+    "Psycedelic",
+    "Raw",
+    "Energetic"
+  ],
+  "producer":"Jimmy Page",
+  "spotify":"https://open.spotify.com/album/58MQ0PLijVHePUonQlK76Y"
+},
+
+{
+  "id": 20,
+  "albumName": "The Freewheelin' Bob Dylan",
+  "artist": "Bob Dylan",
+  "image": "https://coverartarchive.org/release-group/169b62aa-c3a5-3ed9-bed1-cc47c4bc51ad/front",
+  "genres": [
+    "Contemporary Folk",
+    "Singer Songwriter",
+    "Folk"
+  ],
+  "releaseDate": "1963-05-27",
+  "vibes": [
+    "Introspective",
+    "Autumn",
+    "Bittersweet"
+  ],
+  "producer":"John Hammond",
+  "spotify":"https://open.spotify.com/album/0o1uFxZ1VTviqvNaYkTJek"
+},
+
+
+{
+  "id": 21,
+  "albumName": "Bringing It All Back Home",
+  "artist": "Bob Dylan",
+  "image": "https://coverartarchive.org/release-group/6cadda7c-fbd0-3b19-9546-56915e3305d8/front",
+  "genres": [
+    "Singer Songwriter",
+    "Folk Rock",
+    "Contemporary Folk"
+  ],
+  "releaseDate": "1965-03-22",
+  "vibes": [
+    "Satirical",
+    "Playful",
+    "Bittersweet"
+  ],
+  "producer":"Tom Wilson",
+  "spotify":"https://open.spotify.com/album/1lPoRKSgZHQAYXxzBsOQ7v"
+},
+
+{
+  "id": 22,
+  "albumName": "Blonde on Blonde",
+  "artist": "Bob Dylan",
+  "image": "https://coverartarchive.org/release-group/329fb554-2a81-3d8a-8e22-ec2c66810019/front",
+  "genres": [
+    "Singer Songwriter",
+    "Folk Rock",
+    "Blues Rock"
+  ],
+  "releaseDate": "1966-05-20",
+  "vibes": [
+    "Autumn",
+    "Introspective",
+    "Sarcastic"
+  ],
+  "producer":"Bob Johnston",
+  "spotify":"https://open.spotify.com/album/4NP1rhnsPdYpnyJP0p0k0L"
+},
+
+
+{
+  "id": 23,
+  "albumName": "Led Zepellin",
+  "artist": "Led Zepellin",
+  "image": "https://coverartarchive.org/release-group/0f18ec88-aa87-38a9-8a65-f03d81763560/front",
+  "genres": [
+    "Hard Rock",
+    "Psychedelic Rock",
+    "Blues Rock"
+  ],
+  "releaseDate": "1969-01-12",
+  "vibes": [
+    "Raw",
+    "Energetic",
+    "Psycedelic"
+  ],
+  "producer":"Jimmy Page",
+  "spotify":"https://open.spotify.com/album/3ycjBixZf7S3WpC5WZhhUK"
+},
+
+{
+  "id": 23,
+  "albumName": "The Doors",
+  "artist": "The Doors",
+  "image": "https://coverartarchive.org/release-group/8ebffd15-06c3-3b88-a761-ec18c5513287/front",
+  "genres": [
+    "Acid Rock",
+    "Psychedelic Rock",
+    "Blues Rock"
+  ],
+  "releaseDate": "1967-01-04",
+  "vibes": [
+    "Dark",
+    "Sureal",
+    "Psycedelic"
+  ],
+  "producer":"Paul A. Rothchild",
+  "spotify":"https://open.spotify.com/album/1jWmEhn3ggaL6isoyLfwBn"
+},
+
+{
+  "id": 24,
+  "albumName": "The Velvet Underground",
+  "artist": "The Velvet Underground & Nico",
+  "image": "https://coverartarchive.org/release-group/a616dcf5-7a1f-3afe-a53b-27281c2bf75e/front",
+  "genres": [
+    "Pop Rock",
+    "Folk Rock",
+    "Folk Pop"
+  ],
+  "releaseDate": "1969-03-01",
+  "vibes": [
+    "Mellow",
+    "Nocturnal",
+    "Calm"
+  ],
+  "producer":"Lou Reed",
+  "spotify":"https://open.spotify.com/album/1aERiG8Qvs5LgxplWi3fkL"
+},
+
+
+{
+  "id": 25,
+  "albumName": "Hot Buttered Soul",
+  "artist": "Isaac Hayes",
+  "image": "https://coverartarchive.org/release-group/e76d4f75-f09b-3f5b-aca9-44ac4489e58d/front",
+  "genres": [
+    "Progressive Soul",
+    "Psychedelic Soul",
+    "Spoken Word"
+  ],
+  "releaseDate": "1969-06-01",
+  "vibes": [
+    "Warm",
+    "Passionate",
+    "Romantic"
+  ],
+  "producer":"Al Bell",
+  "spotify":"https://open.spotify.com/album/71rxIr6MJYUzDG9ge6Jq3J"
+},
+
+
+
+{
+  "id": 26,
+  "albumName": "The Black Saint and the Sinner Lady",
+  "artist": "Mingus",
+  "image": "https://coverartarchive.org/release-group/966fede2-31b2-3b6a-ab50-4a650d3bb97d/front",
+  "genres": [
+    "Jazz",
+    "Modal Jazz",
+    "Spoken Word"
+  ],
+  "releaseDate": "1969-06-01",
+  "vibes": [
+    "Warm",
+    "Passionate",
+    "Romantic"
+  ],
+  "producer":"Al Bell",
+  "spotify":"https://open.spotify.com/album/71rxIr6MJYUzDG9ge6Jq3J"
+},
+
+{
+  "id": 27,
+  "albumName": "The Court of the Crimson King",
+  "artist": "King Crimson",
+  "image": "https://coverartarchive.org/release-group/a50636b5-5233-3329-a7f3-dba3d0e00ef7/front",
+  "genres": [
+    "Progressive Rock",
+    "Art Rock",
+    "Free Improvisation"
+  ],
+  "releaseDate": "1969-10-10",
+  "vibes": [
+    "Epic",
+    "Psycedelic",
+    "Apocalyptic"
+  ],
+  "producer":"King Crimson",
+  "spotify":"https://open.spotify.com/album/5wec5BciMpDMzlEFpYeHse"
+},
+
+{
+  "id": 27,
+  "albumName": "The Court of the Crimson King",
+  "artist": "King Crimson",
+  "image": "https://coverartarchive.org/release-group/a50636b5-5233-3329-a7f3-dba3d0e00ef7/front",
+  "genres": [
+    "Progressive Rock",
+    "Art Rock",
+    "Free Improvisation"
+  ],
+  "releaseDate": "1969-10-10",
+  "vibes": [
+    "Epic",
+    "Psycedelic",
+    "Apocalyptic"
+  ],
+  "producer":"King Crimson",
+  "spotify":"https://open.spotify.com/album/5wec5BciMpDMzlEFpYeHse"
+},
+
+
+{
+  "id": 28,
+  "albumName": "A Love Supreme",
+  "artist": "John Coltrane",
+  "image": "https://coverartarchive.org/release-group/77cf47ba-58cd-3f3d-a5f9-79bf89860421/front",
+  "genres": [
+    "Spiritual Jazz",
+    "Post Bop",
+    "Modal Jazz"
+  ],
+  "releaseDate": "1964-01-01",
+  "vibes": [
+    "Spiritual",
+    "Uplifting",
+    "Passionate"
+  ],
+  "producer":"Bob Thiele",
+  "spotify":"https://open.spotify.com/album/5DXmUb5WnwvBeNJDgXx3sL"
+},
+
+{
+  "id": 29,
+  "albumName": "Karma",
+  "artist": "Pharoah Sanders",
+  "image": "https://coverartarchive.org/release-group/22f978cb-26e6-3757-a13a-347970574eec/front",
+  "genres": [
+    "Spiritual Jazz",
+    "Free Jazz",
+    "Soul Jazz"
+  ],
+  "releaseDate": "1969-05-01",
+  "vibes": [
+    "Ethereal",
+    "Uplifting",
+    "Spiritual"
+  ],
+  "producer":"Bob Thiele",
+  "spotify":"https://open.spotify.com/album/4VDXGlGAtdRymlguxaRTtB"
+},
+
+
+{
+  "id": 30,
+  "albumName": "In a Silent Way",
+  "artist": "Miles Davis",
+  "image": "https://coverartarchive.org/release-group/7d0a9612-7636-34fe-84d9-445c8df9c0f3/front",
+  "genres": [
+    "Jazz Fusion",
+    "Ambient",
+    "Modal Jazz"
+  ],
+  "releaseDate": "1969-06-30",
+  "vibes": [
+    "Atmospheric",
+    "Mellow",
+    "Nocturnal"
+  ],
+  "producer":"Teo Macero",
+  "spotify":"https://open.spotify.com/album/0Hs3BomCdwIWRhgT57x22T"
+},
+
+{
+  "id": 31,
+  "albumName": "Hot Rats",
+  "artist": "Frank Zappa",
+  "image": "https://coverartarchive.org/release-group/3f974fbd-9db8-3dff-9466-b9ae6fd9146c/front",
+  "genres": [
+    "Jazz-Rock",
+    "Jazz Fusion",
+    "Progressive Rock"
+  ],
+  "releaseDate": "1969-10-10",
+  "vibes": [
+    "Playful",
+    "Chaotic",
+    "Humorous"
+  ],
+  "producer":"Frank Zappa",
+  "spotify":"https://open.spotify.com/album/0WYYrC9My9rYWigac003hw"
+},
+
+{
+  "id": 32,
+  "albumName": "My Favorite Thinge",
+  "artist": "John Coltrane",
+  "image": "https://coverartarchive.org/release-group/b60cdf20-74b7-3bed-b233-0f4818235895/front",
+  "genres": [
+    "Post Bop",
+    "Modal Jazz",
+    "Cool Jazz"
+  ],
+  "releaseDate": "1961-03-01",
+  "vibes": [
+    "Calm",
+    "Cozy",
+    "Hypnotic"
+  ],
+  "producer":"Nesuhi Ertegun",
+  "spotify":"https://open.spotify.com/album/3nLStxdTkSzihxm7FTLzCP"
+},
+
+{
+  "id": 33,
+  "albumName": "Nina Simone Sings the Blues",
+  "artist": "Nina Simone",
+  "image": "https://coverartarchive.org/release-group/3e756ef5-ffa4-3d48-83ae-f7f856a2b989/front",
+  "genres": [
+    "Blues",
+    "Soul Blues",
+    "Rythm and Blues"
+  ],
+  "releaseDate": "1967-03-20",
+  "vibes": [
+    "Blue"
+    
+  ],
+  "producer":"Danny Davis",
+  "spotify":"https://open.spotify.com/album/12aKG91Tj6hJFOe90TzcX2"
+},
+{
+  "id": 34,
+  "albumName": "I Never Loved a Man the Way I Love You",
+  "artist": "Aretha Franklin",
+  "image": "https://coverartarchive.org/release-group/7d8f07a7-4c64-3afb-8daf-8f1d4df89a78/front",
+  "genres": [
+    "Souther Soul",
+    "Deep Soul",
+    "Rythm and Blues"
+  ],
+  "releaseDate": "1967-03-10",
+  "vibes": [
+    "Bittersweet",
+    "Longing",
+    "Sentimental"
+  ],
+  "producer":"Jerry Wexler",
+  "spotify":"https://open.spotify.com/album/5WndWfzGwCkHzAbQXVkg2V"
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 ]

@@ -15,14 +15,17 @@
              <h1>WEBSITE</h1>
          </a></div>
          
-         <div class="dropDown">
-            <button class="dropBtn"><img src="/img/dropdown.png" alt="dropdownslikica"></button>
-
-            <div class="dropDownContent">
-            <div class = "dropDownRow"><a href="/html/addAlbum.html">Add new</a></div>
-            <div class = "dropDownRow"><a href="/html/deleteAlbum.html">Delete</a></div>
-            <div class = "dropDownRow"><a href="/html/randomAlbum.html">Random</a></div>
-            </div>
+         <nav>
+             <div class="dropDown">
+                <button class="dropBtn"><img src="/img/dropdown.png" alt="dropdownslikica"></button>
+                <div class="dropDownContent">
+                <div class = "dropDownRow"><a href="/html/addAlbum.html">Add new</a></div>
+                <div class = "dropDownRow"><a href="/html/deleteAlbum.html">Delete</a></div>
+                <div class = "dropDownRow"><a href="/html/randomAlbum.html">Random</a></div>
+                <div class = "dropDownRow"><a href="#">60/70s</a></div>
+             
+                </div>
+         </nav>
     
     </header>
         
@@ -33,44 +36,11 @@
 
 <div class="mainContent">
 
-    <div> <h2>TODAY'S 5 ALBUMS</h2> </div>
+    <div class="titleCard"> <h2>FIVE RANDOM ALBUMS</h2> </div>
 
-        <a href="albumTab.html" class="albumTabLink">
-            <div class = "albumBlock">
-                <div class="albumCover"> <img src= "https://coverartarchive.org/release-group/b2460e22-8948-441a-b894-f031b57d4231/front" alt="slikica"></div>
-                <div class="artist"> <h3>twenty one pilots</h3> </div>
-                <div class = "albumName"> <h3>Trench</h3> </div>
-                <div class = "year"> <h4>2018</h4> </div>
-            </div>
-        </a>
+        <div id="frontAlbums"> </div>
 
-        <div class = "albumBlock">
-            <div class="albumCover"> <img src= "https://coverartarchive.org/release-group/c64314d9-f071-4632-bd96-af53730ef0d0/front" alt="slikica"></div>
-            <div class="artist"> <h3>twenty one pilots</h3> </div>
-            <div class = "albumName"> <h3>Regional at best</h3> </div>
-            <div class = "year"> <h4>2011</h4> </div>
-        </div>
-
-        <div class = "albumBlock">
-            <div class="albumCover"> <img src= "https://coverartarchive.org/release-group/71304780-1d90-4c34-bf5b-84935d8348bc/front"></div>
-            <div class="artist"> <h3>twenty one pilots</h3> </div>
-            <div class = "albumName"> <h3>Vessel</h3> </div>
-            <div class = "year"> <h4>2013</h4> </div>
-        </div>
-
-        <div class = "albumBlock">
-            <div class="albumCover"> <img src= "https://coverartarchive.org/release-group/56a58213-5784-44d3-859c-8ae84e4f47cc/front" alt="slikica"></div>
-            <div class="artist"> <h3>twenty one pilots</h3> </div>
-            <div class = "albumName"> <h3>Scaled and Icy</h3> </div>
-            <div class = "year"> <h4>2021</h4> </div>
-        </div>
-
-        <div class="albumBlock">
-            <div class="albumCover"> <img src= "https://coverartarchive.org/release-group/7d1a547f-e58e-4601-b682-300e39a4aa18/front"></div>
-            <div class="artist"> <h3>twenty one pilots</h3> </div>
-            <div class = "albumName"> <h3>Breach</h3> </div>
-            <div class = "year"> <h4>2025</h4> </div>
-        </div>
+        
 
       
         
@@ -92,7 +62,7 @@
 
 <div class = "mainContent"> 
 
-     <div> <h2>ALBUMI KOJI SU IZASLI NA DANASNJI DAN</h2> </div>
+     <div class="titleCard"> <h2>ALBUMI KOJI SU IZASLI NA DANASNJI DAN</h2> </div>
 
   
 
@@ -103,8 +73,7 @@
     
     
 
-
-
+<script src="../js/albums.js"></script>
 
 </body>
 </html>

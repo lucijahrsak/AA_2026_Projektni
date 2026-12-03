@@ -9,7 +9,17 @@
     + add new album 
     + delete album from list
     + get random
+    + 60s / 70s frenzy
 
 
 
  + dodat search bar za albume 
+
+
+
+
+IZ KRITERIJA:
+
+
+ + mora postojat neki paragraf
+ + mora postojat lista
